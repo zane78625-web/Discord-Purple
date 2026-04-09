@@ -1,0 +1,20 @@
+{
+  "1491808838213701725": {
+    "channel_id": 1491564302212141127,
+    "prize": "Pula lui kamikaze",
+    "winners": 1,
+    "end_time": "2026-04-09T17:35:53.427232",
+    "host_id": 1373352905234452670,
+    "required_role": null,
+    "ended": true
+  },
+  "1491810377447768115": {
+    "channel_id": 1072565977713233953,
+    "prize": "Pula",
+    "winners": 1,
+    "end_time": "2026-04-09T17:42:00.318964",
+    "host_id": 1373352905234452670,
+    "required_role": null,
+    "ended": true
+  }
+}
